@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLACK CUT | Barbería</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#080b12;color:white}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#101722}
+.logo{font-size:25px;font-weight:bold}
+.logo span{color:#168cff}
+nav a{color:white;text-decoration:none;margin-left:15px;font-size:14px}
+.hero{min-height:520px;display:flex;align-items:center;padding:70px 9%;background:linear-gradient(90deg,#080b12 15%,rgba(8,11,18,.75)),url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1400') center/cover}
+.hero div{max-width:550px}
+.hero h1{font-size:52px;margin-bottom:20px}
+.hero h1 span{color:#168cff}
+.hero p{color:#d0d6df;line-height:1.7}
+.btn{display:inline-block;background:#087bea;color:white;text-decoration:none;padding:14px 23px;border-radius:6px;margin-top:25px;font-weight:bold}
+section{padding:65px 8%}
+h2{text-align:center;font-size:30px;margin-bottom:35px}
+h2 span{color:#168cff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:#121b29;border:1px solid #26374d;border-radius:12px;overflow:hidden}
+.card img{width:100%;height:170px;object-fit:cover}
+.card div{padding:20px}
+.card h3{color:#39a0ff;margin-bottom:10px}
+.card p{color:#c0cad8;line-height:1.6}
+.price{font-size:21px;font-weight:bold;color:white;margin-top:15px}
+.about{text-align:center;background:#101722}
+.about p{max-width:650px;margin:auto;color:#c0cad8;line-height:1.8}
+.contact{text-align:center}
+footer{text-align:center;padding:25px;background:#101722;color:#8996a8}
+@media(max-width:600px){
+header{flex-direction:column;gap:15px}
+nav a{margin:0 6px}
+.hero h1{font-size:38px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">BLACK <span>CUT.</span></div>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<div class="hero" id="inicio">
+<div>
+<h1>ESTILO QUE<br><span>MARCA DIFERENCIA.</span></h1>
+<p>Más que un corte, una experiencia. Descubre un estilo único con profesionales dedicados a cada detalle.</p>
+<a href="#servicios" class="btn">Ver servicios</a>
+</div>
+</div>
+
+<section id="servicios">
+<h2>NUESTROS <span>SERVICIOS</span></h2>
+
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600" alt="Corte de cabello">
+<div><h3>Corte clásico</h3><p>Un estilo limpio y elegante para cualquier ocasión.</p><div class="price">$20.000</div></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600" alt="Barba">
+<div><h3>Arreglo de barba</h3><p>Detalles y definición para un acabado impecable.</p><div class="price">$12.000</div></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600" alt="Diseño de cabello">
+<div><h3>Corte + diseño</h3><p>Personaliza tu estilo con un diseño especial.</p><div class="price">$25.000</div></div>
+</div>
+</div>
+</section>
+
+<section class="about" id="nosotros">
+<h2>ESTILO, CALIDAD Y <span>PRECISIÓN</span></h2>
+<p>En BLACK CUT creemos que cada persona merece un estilo propio. Trabajamos para ofrecer una experiencia moderna, cómoda y profesional.</p>
+</section>
+
+<section class="contact" id="contacto">
+<h2>¿LISTO PARA TU <span>CAMBIO?</span></h2>
+<p>Visítanos y descubre tu próximo estilo.</p>
+<a href="#inicio" class="btn">Volver al inicio</a>
+</section>
+
+<footer>
+Proyecto de demostración creado por MAIK DIGITAL © 2026
+</footer>
+
+</body>
+</html>
