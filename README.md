@@ -1,16 +1,24 @@
-## Hi there 👋
+⚡ MAIK DIGITAL
 
-<!--
-**maik-digital/maik-digital** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+"Lo imaginas, lo digitalizamos".
 
-Here are some ideas to get you started:
+Somos MAIK DIGITAL, un proyecto enfocado en crear soluciones digitales modernas y creativas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ¿Qué ofrecemos?
+
+- Diseño y desarrollo de páginas web.
+- Catálogos digitales.
+- Plantillas web personalizables.
+- Soluciones digitales para pequeños negocios.
+
+  Nuestra identidad
+
+- Negro: elegancia y modernidad.
+- Azul eléctrico: tecnología e innovación.
+- Blanco: claridad y simplicidad.
+ 
+  Nuestra misión
+
+Transformar ideas en experiencias digitales.
+
+© 2026 MAIK DIGITAL. Todos los derechos reservados.
