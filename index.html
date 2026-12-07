@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAIK DIGITAL</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080b12;
+  color: white;
+}
+
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1d293b;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #168cff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: radial-gradient(circle at top, #102b50, #080b12 65%);
+}
+
+.hero h1 {
+  font-size: 43px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #168cff;
+}
+
+.hero p {
+  color: #b8c5d8;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 25px;
+  background: #087bea;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+section {
+  padding: 65px 8%;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 29px;
+}
+
+h2 span {
+  color: #168cff;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111a29;
+  border: 1px solid #24344d;
+  padding: 25px;
+  border-radius: 13px;
+}
+
+.card h3 {
+  color: #38a0ff;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #bdc8d8;
+  line-height: 1.6;
+}
+
+.contact {
+  text-align: center;
+  background: #0d1522;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8290a4;
+  border-top: 1px solid #1d293b;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 7px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MAIK <span>DIGITAL.</span></div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<div class="hero" id="inicio">
+  <h1>Lo imaginas,<br><span>lo digitalizamos.</span></h1>
+  <p>
+    Creamos soluciones digitales modernas para llevar tus ideas
+    y negocios al siguiente nivel.
+  </p>
+  <a href="#servicios" class="btn">Explorar servicios</a>
+</div>
+
+<section id="servicios">
+  <h2>Nuestros <span>servicios</span></h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Diseño web</h3>
+      <p>Páginas web modernas y adaptadas a celulares y computadores.</p>
+    </div>
+
+    <div class="card">
+      <h3>Catálogos digitales</h3>
+      <p>Presenta tus productos y servicios de una manera profesional.</p>
+    </div>
+
+    <div class="card">
+      <h3>Plantillas web</h3>
+      <p>Diseños digitales personalizables para diferentes proyectos.</p>
+    </div>
+
+    <div class="card">
+      <h3>Personalización</h3>
+      <p>Adaptamos diseños y páginas a las necesidades de cada negocio.</p>
+    </div>
+  </div>
+</section>
+
+<section id="catalogo">
+  <h2>Catálogo <span>digital</span></h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Plantilla web</h3>
+      <p>Ejemplo de diseño web personalizable.</p>
+    </div>
+
+    <div class="card">
+      <h3>Menú digital</h3>
+      <p>Ejemplo de catálogo para restaurantes y emprendimientos.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <h2>Hagamos realidad tu <span>idea</span></h2>
+  <p>¿Tienes un proyecto? Contáctanos y hablemos.</p>
+  <!-- Agregaremos aquí tu enlace de WhatsApp cuando lo tengas -->
+</section>
+
+<footer>
+  © 2026 MAIK DIGITAL. Todos los derechos reservados.
+</footer>
+
+</body>
+</html>
